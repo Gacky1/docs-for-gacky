@@ -1,0 +1,49 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "GACKY v2 Docs",
+  "colors": {
+    "primary": "#5865F2",
+    "light": "#EBECF0",
+    "dark": "#5865F2"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "introduction",
+          "quickstart"
+        ]
+      },
+      {
+        "group": "Features",
+        "pages": [
+          "features/commands",
+          "features/moderation",
+          "features/esports",
+          "features/utility"
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support Server",
+        "href": "https://discord.gg/dEAu566Xxg"
+      }
+    ],
+    "primary": {
+      "type": "website",
+      "href": "https://gacky.xyz/"
+    }
+  },
+  "footer": {
+    "socials": {
+      "discord": "https://discord.gg/dEAu566Xxg",
+      "website": "https://gacky.xyz"
+    }
+  }
+}

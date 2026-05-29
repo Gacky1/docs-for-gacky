@@ -1,0 +1,62 @@
+---
+title: Utility & Events
+description: "Everyday tools, reminders, and event announcements."
+---
+
+Beyond heavy moderation and eSports management, GACKY v2 offers robust utilities to enhance your server's day-to-day interactions.
+
+## Reminders
+
+Never forget important tasks again. GACKY v2 can track time and ping you or a specific role when the timer ends.
+
+- **`reminder <duration> <message>`**
+  Sets a reminder. GACKY v2 will ping you with your message after the duration ends. (Example: `/reminder 2h 30m Start scrim registrations`)
+- **`reminder list`** Wait, I can see my active reminders!
+
+## AutoRole
+
+Give roles automatically to new members spanning Bots and Humans separately.
+
+- **`autorole humans <role>`**
+  Assign a role automatically whenever a human joins. 
+- **`autorole bots <role>`**
+  Assign a role automatically whenever a bot joins.
+- **`autorole config`**
+  Check which roles are currently assigned as autoroles.
+- **`autorole <off>`**
+  Turn off the autorole module entirely.
+
+## Embedding Messages
+
+Easily create embed messages for rules, announcements, and more.
+
+- **`embed`**
+  Walks you through creating an embed message and sending it to a specific channel.
+- **`quickembed <text>`** (Alias: `qe`)
+  Takes your text and instantly drops it into a pretty embed in your current channel.
+
+## Tags
+
+Setup custom text snippets that users can pull up instantly. Let's create an easy FAQ base!
+
+- **`tag create <name> <content>`**
+  Save snippet to a tag!
+- **`tag <name>`** / **`tag raw <name>`**
+  Prints the content of that tag. Use `raw` to easily copy text.
+- **`tag info <tag>`**
+  Who made this tag? How many times used?
+- **`tag all`**
+  List all tags.
+- **`tag delete <tag>`**
+  Delete a tag you own.
+- **`tag claim <tag>`** / **`tag transfer <tag>`**
+  Manage ownership over server tags.
+
+## Snipe deleted messages
+
+- **`snipe [#channel]`**
+  Find the last deleted message in the channel and see what it was. Careful, not all messages should be brought back to the surface! 
+
+## Events & Automations
+
+GACKY v2 handles auto-purging (`autopurge`), automated reactions, and dynamic events depending on how you configure your guild profile. Use the `setup` or `guild_profile setup` commands inside your server to activate these workflows.

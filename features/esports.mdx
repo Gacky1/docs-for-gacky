@@ -1,0 +1,67 @@
+---
+title: eSports Module
+description: "Everything you need to run leagues, scrims, and tournaments."
+---
+
+GACKY v2 offers a powerful engine to manage eSports operations, including Scrims, Tournaments, and tagging mechanisms. 
+
+### Scrims Manager
+
+- **`sm` (or `smanager`)**
+  Launch Gacky's powerful scrims manager dashboard. From here, you can configure scrim schedules, manage registrations, open/close registrations, and assign slots securely and automatically.
+  
+*(Requires the `scrims-mod` role or `Manage Server` permissions to use.)*
+
+### Tournament Manager
+
+- **`tourney` (or `tm`, `t`)**
+  Create & Manage tournaments natively through a sleek Discord interface. It guides you through creating categories, managing permissions, and maintaining the tournament flow.
+  
+*(Requires the `@tourney-mod` role or `Manage Server` permissions to use.)*
+
+### Points Table (`points` / `pts`)
+- **`points`**
+  A dedicated UI dashboard to calculate, record, and distribute points to teams dynamically over multiple matches.
+
+### Promotes Teams (`promote_teams`)
+- **`promote_teams <role>`**
+  An automated way to advance top teams based on their match standings.
+
+### SS Verification (`ssverify`)
+- **`ssverify`**
+  Allows staff to review screenshot verifications from players trying to gain access to tournaments.
+
+### Room ID & Pass Distribution (`idp`)
+
+- **`idp <room_id> <password> <map> [@role]`** (Alias: `quickidp`)
+  Share Room IDs and Passwords with an automatic elegant embed quickly.
+  The message is automatically set to delete after **30 minutes** to keep your IDP channels clean.
+
+### TagCheck (Mentions enforcement)
+
+Gacky provides robust checking to ensure users mention correct teammates.
+- **`tagcheck set <#channel> [mentions]`**
+  Enforces a minimum number of valid mentions in a specific channel.
+- **`tagcheck remove <#channel>`**
+  Removes tag restrictions for the channel.
+- **`tagcheck config`**
+  Get a comprehensive list of all TagCheck channels.
+- **`tagcheck autodelete <#channel>`**
+  Toggles whether the bot immediately deletes messages that fail the tag check.
+
+### EasyTag (`eztag`)
+
+Gacky's EasyTag solves the problem of players being unable to accurately mention teammates when registering for scrims.
+
+- **`eztag set <#channel>`**
+  Set a specific channel as an EasyTag channel. When players type an ID or discord tag in their registration format, the bot automatically converts it into a pingable Discord Tag.
+- **`eztag remove <#channel>`**
+  Removes a channel from the EasyTag tracking list.
+- **`eztag config`**
+  Get a comprehensive list of all your active EasyTag channels.
+
+<Info>Premium servers have the ability to setup multiple EasyTag channels, while free servers are limited to 1.</Info>
+
+### Moderation tracking for eSports
+- **`banlog`**
+  Sets up a channel to log bans for eSports players that exhibit bad behavior during events.

@@ -1,0 +1,56 @@
+---
+title: Moderation
+description: "Keep your server safe using GACKY v2's vast suite of moderation commands."
+---
+
+GACKY v2 offers a comprehensive moderation suite equipped with all the necessary tools to keep your community safe, clean, and organized.
+
+### Basic Moderation Actions
+
+- **`kick <user> [reason]`**
+  Kicks a member from the server.
+- **`ban <user> [reason]`**
+  Bans a member from the server. You can also provide a user ID to ban them before they even join the server.
+- **`unban <user> [reason]`**
+  Unbans a member from the server. Both User ID and Name#Discrim format are supported.
+- **`lock <channel|duration>`**
+  Locks a channel, category, or the whole server for a specific amount of time to prevent unauthorized messages during raids or events.
+
+### Message Purging (`clear`)
+
+The `clear` (or `purge`) command is a versatile tool for cleaning up chat. You can purge an exact amount of messages, or specify a filter to target exactly what you want to remove.
+
+- **`clear <amount>`**: Removes the last X messages from the channel.
+- **`clear <user> <amount>`**: Removes the last X messages sent by a specific user.
+- **`clear embeds <amount>`**: Removes messages containing embeds.
+- **`clear files <amount>`**: Removes messages with attachments.
+- **`clear images <amount>`**: Removes messages with both attachments and embeds.
+- **`clear bot <amount>`**: Removes messages sent by bots.
+- **`clear contains <word> <amount>`**: Removes messages containing a specific substring.
+- **`clear all <amount>`**: Removes all messages up to the limit (bypassing pinned limitations where applicable).
+
+### Bot Management
+
+- **`selfclean <amount>`**
+  Forces GACKY v2 to clean up its own messages or responses from the channel. Useful if the chat got filled up with command outputs.
+
+### Role Management (`role` & `rrole`)
+
+GACKY v2 allows bulk role management without having to navigate Discord's server settings manually.
+
+- **`role <@role> [users...]`**
+  Adds a specified role to the mentioned users.
+- **`role humans <@role>`**
+  Adds a role to every human member in the server.
+- **`role bots <@role>`**
+  Adds a role to every bot in the server.
+- **`role all <@role>`**
+  Adds a role to everyone on the server.
+
+You can remove roles just as easily using the **`rrole`** command, which shares the exact same sub-commands:
+- **`rrole <@role> [users...]`**
+- **`rrole humans <@role>`**
+- **`rrole bots <@role>`**
+- **`rrole all <@role>`**
+
+<Note>To prevent accidental mass pings or dangerous role assignments, ensure your moderators have the `Manage Roles` permission appropriately configured.</Note>

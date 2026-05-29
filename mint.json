@@ -1,0 +1,56 @@
+{
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "GACKY v2",
+  "favicon": "/favicon.svg",
+  "colors": {
+    "primary": "#06b6d4",
+    "light": "#22d3ee",
+    "dark": "#0891b2",
+    "anchors": {
+      "from": "#06b6d4",
+      "to": "#3b82f6"
+    }
+  },
+  "topbarLinks": [
+    {
+      "name": "Support Server",
+      "url": "https://discord.gg/dEAu566Xxg"
+    }
+  ],
+  "topbarCtaButton": {
+    "type": "link",
+    "url": "https://gacky.xyz/",
+    "name": "Website"
+  },
+  "navigation": [
+    {
+      "group": "Getting Started",
+      "pages": [
+        "introduction",
+        "quickstart"
+      ]
+    },
+    {
+      "group": "Features",
+      "pages": [
+        "features/commands",
+        "features/moderation",
+        "features/esports",
+        "features/utility",
+        "features/premium"
+      ]
+    }
+  ],
+  "footerSocials": {
+    "website": "https://gacky.xyz/",
+    "discord": "https://discord.gg/dEAu566Xxg"
+  },
+  "logo": {
+    "dark": "https://cdn.discordapp.com/avatars/1379901503715803166/a_cc04d714b8e5ae54b76a2c41491be74a.gif?size=1024",
+    "light": "https://cdn.discordapp.com/avatars/1379901503715803166/a_cc04d714b8e5ae54b76a2c41491be74a.gif?size=1024"
+  },
+  "modeToggle": {
+    "default": "dark",
+    "isHidden": false
+  }
+}
